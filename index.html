@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookCart</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <h2>📚 𝔹𝕠𝕠𝕜ℂ𝕒𝕣𝕥</h2>
+        </div>
+        <nav>
+            <ul>
+            <li><a href="#">ℍ𝕠𝕞𝕖</a></li>
+            <li><a href="#">𝔹𝕠𝕠𝕜𝕤</a></li>
+              <li><a href="#">ℂ𝕒𝕥𝕖𝕘𝕠𝕣𝕚𝕖𝕤</a></li>
+                <li><a href="#">𝔸𝕓𝕠𝕦𝕥</a></li>
+                <li><a href="#">ℂ𝕠𝕟𝕥𝕒𝕔𝕥</a></li>
+
+            </ul>
+        </nav>
+        <div class="icons">
+
+            <div class="favorite">
+                ❤️
+             <span id="favCount">0</span>
+            </div>
+            <div class="cart">
+            🛒
+            <span id="cartCount">0</span>
+
+            </div>
+
+        </div>
+    </header>
+    <section class="hero">
+
+        <h1>Welcome To BookCart</h1>
+
+        <p>
+            Discover Amazing Books At Affordable Prices.
+        </p>
+
+        <button>Shop Now</button>
+
+    </section>
+
+    <section class="books">
+
+        <h2>Popular Books</h2>
+
+        <div id="bookContainer" class="book-container">
+
+            <div class="book">
+
+                <img src="https://jamesclear.com/wp-content/uploads/2020/11/atomic-habits_gallery_hi-res_01.jpg" alt="Book">
+
+                <h3>Atomic Habits</h3>
+
+                <p>₹200</p>
+
+                <div class="buttons">
+
+                    <button class="favBtn">
+                        ❤️ Favorite
+                    </button>
+
+                    <button class="cartBtn">
+                        Add Cart
+                    </button>
+
+                </div>
+
+            </div>
+    
+            <div class="book">
+
+                <img src="https://imgv2-1-f.scribdassets.com/img/document/521616497/original/97db396094/1?v=1" alt="Book">
+
+                <h3>Rich Dad Poor Dad</h3>
+                <p>₹180</p>
+                <div class="buttons">
+
+                    <button class="favBtn">
+                        ❤️ Favorite
+                    </button>
+
+                    <button class="cartBtn">
+                        Add Cart
+                    </button>
+                </div>
+
+            </div>
+
+            <!-- Book 3 -->
+
+            <div class="book">
+
+                <img src="https://miro.medium.com/1*s2o7zMsuP009MhpFkDoQEQ.jpeg" alt="Book">
+                <h3>Clean Code</h3>
+                <p>₹250</p>
+                <div class="buttons">
+
+                    <button class="favBtn">
+                        ❤️ Favorite
+                    </button>
+
+                    <button class="cartBtn">
+                        Add Cart
+                    </button>
+
+                </div>
+
+            </div>
+            <div class="book">
+                <img src="https://m.media-amazon.com/images/I/81BROimNPvL._AC_UF1000,1000_QL80_.jpg" alt="Book">
+
+                <h3>Java Programming</h3>
+
+                <p>₹120</p>
+
+                <div class="buttons">
+
+                    <button class="favBtn">
+                        ❤️ Favorite
+                    </button>
+
+                    <button class="cartBtn">
+                        Add Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- Book 5 -->
+
+            <div class="book">
+
+                <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSTf6lPgCs5vdDIXM85pVmZ2Np1ilwMXtpaI0RAKWhrki-z15d-88_ryWQwottCjJdY0Rqyet8hm64qpjSakGtpoRXS1TUVetza0uPchnoBBMMRkG15QpZM" alt="Book">
+
+                <h3>Python Crash Course</h3>
+
+                <p>₹140</p>
+
+                <div class="buttons">
+
+                    <button class="favBtn">
+                        ❤️ Favorite
+                    </button>
+
+                    <button class="cartBtn">
+                        Add Cart
+                    </button>
+
+                </div>
+
+            </div>
+            <div class="book">
+
+                <img src="https://m.media-amazon.com/images/I/71xVWN7st9L._AC_UF1000,1000_QL80_AIweblab1381794,T1_.jpg" alt="Book">
+
+                <h3>JavaScript Guide</h3>
+
+                <p>₹190</p>
+
+                <div class="buttons">
+
+                    <button class="favBtn">
+                        ❤️ Favorite
+                    </button>
+
+                    <button class="cartBtn">
+                        Add Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="book">
+
+                <img src="https://m.media-amazon.com/images/I/71din4TLubL._UF1000,1000_QL80_.jpg" alt="Book">
+
+                <h3>Deep Work</h3>
+                <p>₹160</p>
+
+                <div class="buttons">
+
+                    <button class="favBtn">
+                        ❤️ Favorite
+                    </button>
+
+                    <button class="cartBtn">
+                        Add Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div class="book">
+
+                <img src="https://m.media-amazon.com/images/I/81ZtAPCqyGL._AC_UF1000,1000_QL80_.jpg" alt="Book">
+
+                <h3>The Alchemist</h3>
+
+                <p>₹210</p>
+
+                <div class="buttons">
+
+                    <button class="favBtn">
+                        ❤️ Favorite
+                    </button>
+
+                    <button class="cartBtn">
+                        Add Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div class="book">
+
+                <img src="https://ssrme.in/wp-content/uploads/2024/11/Think-Grow-Rich-517x800-1.jpg" alt="Book">
+
+                <h3>Think and Grow Rich</h3>
+
+                <p>₹120</p>
+
+                <div class="buttons">
+
+                    <button class="favBtn">
+                        ❤️ Favorite
+                    </button>
+
+                    <button class="cartBtn">
+                        Add Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="book">
+
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnwWaD2kVypTwCymSzj2moQ7_HarMqjQ_SvgE7ONjQDg&s=10" alt="Book">
+
+                <h3>Data Structures</h3>
+
+                <p>₹560</p>
+
+                <div class="buttons">
+
+                    <button class="favBtn">
+                        ❤️ Favorite
+                    </button>
+
+                    <button class="cartBtn">
+                        Add Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="cart-section">
+
+        <h2>🛒 My Cart</h2>
+
+        <div id="cartItems">
+
+        </div>
+
+        <h3 id="totalPrice">
+            Total : ₹0
+        </h3>
+
+    </section>
+
+
+    <footer>
+
+        <p>
+         BookCart |
+            Made with ❤️ using HTML CSS JavaScript
+
+        </p>
+
+    </footer>
+
+    <script src="javascript.js"></script>
+
+</body>
+</html>
